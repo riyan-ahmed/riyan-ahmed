@@ -19,7 +19,7 @@
 
 ## About me
 
-I'm a UK-based **DevOps Engineer with over two years of professional experience** across cloud infrastructure, deployment automation and platform operations. I've worked with teams at **DRIFE**, **Carrier Abound** and the **University of Hertfordshire**, combining day-to-day engineering work with practical research into secure delivery.
+I'm a UK-based **DevOps Engineer with approximately three years of professional experience** across cloud infrastructure, deployment automation and platform operations. I've worked with teams at **DRIFE**, **Carrier Abound** and the **University of Hertfordshire**, combining day-to-day engineering work with practical research into secure delivery.
 
 I focus on **AWS, Terraform, Kubernetes and CI/CD**, with a growing interest in **site reliability engineering**, observability and automating operational work. I enjoy troubleshooting issues, understanding why systems fail and making the next deployment easier to operate.
 
@@ -59,6 +59,7 @@ I focus on **AWS, Terraform, Kubernetes and CI/CD**, with a growing interest in 
 - **DRIFE | Associate Cloud Developer (Nov 2022 – Jul 2023), DevOps Engineer (Jul 2023 – Jan 2024):** Supported AWS EKS workloads, Jenkins pipelines, Kubernetes troubleshooting, reviewed infrastructure changes and release verification.
 - **Carrier Abound | DevOps Engineer (Mar – Aug 2024):** Worked with Terraform across environments, CI/CD workflows, container builds and operational documentation.
 - **University of Hertfordshire | Research Assistant (Jul 2025 – Jul 2026):** Built and evaluated automated DevSecOps checks for Java applications, including static analysis, dependency scanning, container scanning and security reporting.
+- **University of Hertfordshire | DevOps Engineer (Contract, Aug 2026 – Present):** Configured local Linux infrastructure and migrated a Django/React application to AWS EC2, automating deployments with Bash and supporting application troubleshooting.
 
 ## Education
 
